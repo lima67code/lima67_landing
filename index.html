@@ -12,14 +12,16 @@
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#FAF8F5" />
 
-  <!-- SEO básico — Catering Peruano Madrid -->
-  <title>Lima 67 | Alta Gastronomía Peruana y Catering de Eventos en Madrid</title>
-  <meta name="description"
+  <!-- SEO básico — Catering Peruano Madrid.
+       Título y descripción de respaldo (HTML sin JavaScript). Al arrancar la app
+       se eliminan y <Seo> (src/components/Seo.tsx) pone los de cada ruta junto
+       con el <link rel="canonical">. -->
+  <title data-seo-fallback>Lima 67 | Alta Gastronomía Peruana y Catering de Eventos en Madrid</title>
+  <meta data-seo-fallback name="description"
     content="Catering de alta gastronomía peruana para bodas en fincas, eventos corporativos y celebraciones privadas en Madrid y toda España. Menús a medida y gestión integral." />
   <meta name="keywords"
     content="catering peruano Madrid, catering bodas Madrid, catering para empresas Madrid, catering Alcobendas, show cooking Madrid, pisco bar para eventos, Lima 67" />
   <meta name="author" content="Lima 67 Catering & Eventos" />
-  <link rel="canonical" href="https://lima67.com/" />
 
   <!-- Open Graph / Redes sociales -->
   <meta property="og:type" content="website" />

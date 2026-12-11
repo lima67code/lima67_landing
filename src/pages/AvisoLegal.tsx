@@ -1,8 +1,13 @@
 import LegalLayout from './LegalLayout';
+import Seo from '../components/Seo';
 
 export default function AvisoLegal() {
   return (
     <LegalLayout title="Aviso Legal">
+      <Seo
+        title="Aviso Legal | Lima 67"
+        description="Aviso legal de Lima 67 Catering & Eventos: datos identificativos del titular, condiciones de uso del sitio web y propiedad intelectual."
+      />
       <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-stone mb-8">
         Última actualización: 19 de noviembre de 2026
       </p>

@@ -1,8 +1,13 @@
 import LegalLayout from './LegalLayout';
+import Seo from '../components/Seo';
 
 export default function PoliticaPrivacidad() {
   return (
     <LegalLayout title="Política de Privacidad">
+      <Seo
+        title="Política de Privacidad | Lima 67"
+        description="Política de privacidad de Lima 67 Catering & Eventos: qué datos personales tratamos, con qué finalidad y cómo ejercer tus derechos."
+      />
       <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-stone mb-8">
         Última actualización: 19 de noviembre de 2026
       </p>

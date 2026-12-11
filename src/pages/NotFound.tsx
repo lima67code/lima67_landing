@@ -1,10 +1,12 @@
 import { Link } from 'react-router-dom';
 import { ArrowLeft } from '@phosphor-icons/react';
 import Logo from '../components/Logo';
+import Seo from '../components/Seo';
 
 export default function NotFound() {
   return (
     <div className="min-h-screen bg-cream flex flex-col">
+      <Seo title="Página no encontrada | Lima 67" noIndex />
       <header className="bg-cream/95 backdrop-blur-md border-b border-bone">
         <div className="max-w-[800px] mx-auto px-6 py-4 flex items-center justify-between">
           <Link

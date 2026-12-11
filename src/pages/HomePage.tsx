@@ -10,6 +10,7 @@ import Pillars from '../components/Pillars';
 import WhyUs from '../components/WhyUs';
 import FormularioSection from '../components/FormularioSection';
 import Footer from '../components/Footer';
+import Seo from '../components/Seo';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -36,6 +37,10 @@ export default function HomePage() {
 
   return (
     <>
+      <Seo
+        title="Lima 67 | Alta Gastronomía Peruana y Catering de Eventos en Madrid"
+        description="Catering de alta gastronomía peruana para bodas en fincas, eventos corporativos y celebraciones privadas en Madrid y toda España. Menús a medida y gestión integral."
+      />
       <a href="#main-content" className="skip-link">
         Saltar al contenido principal
       </a>

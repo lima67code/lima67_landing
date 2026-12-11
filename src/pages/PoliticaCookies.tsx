@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import LegalLayout from './LegalLayout';
+import Seo from '../components/Seo';
 import { openCookiePreferences } from '../cookieconsent';
 
 /**
@@ -35,6 +36,10 @@ const COOKIES = [
 export default function PoliticaCookies() {
   return (
     <LegalLayout title="Política de Cookies">
+      <Seo
+        title="Política de Cookies | Lima 67"
+        description="Política de cookies de Lima 67 Catering & Eventos: qué cookies usamos, para qué y cómo gestionar tus preferencias."
+      />
       <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-stone mb-8">
         Última actualización: {LAST_UPDATED}
       </p>
